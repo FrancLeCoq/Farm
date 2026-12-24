@@ -16,7 +16,7 @@
       <div class="brand">
         <img src="assets/ui/icon.png" alt="Francis" />
         <div>
-          <strong>Francis Farm</strong>
+          <strong>Francis Farm <button id="langBtn" type="button" aria-label="Langue / Language">EN</button></strong>
           <small id="dayLabel">Jour 1 · Le poulailler se réveille</small>
         </div>
       </div>
@@ -31,24 +31,24 @@
 
     <aside id="francis" class="glass">
       <img id="francisMood" src="assets/characters/francis_pilot.png" alt="Francis le Coq" />
-      <p id="francisLine">Bienvenue à la ferme. Plante, récolte, fabrique, livre. Tout est gratuit.</p>
+      <p id="francisLine" data-t>Bienvenue à la ferme. Plante, récolte, fabrique, livre. Tout est gratuit.</p>
     </aside>
 
     <nav id="toolbar" class="glass" aria-label="Actions">
-      <button class="tool active" data-tool="inspect">👆<span>Action</span></button>
-      <button class="tool" data-tool="wheat">🌾<span>Blé</span></button>
-      <button class="tool" data-tool="corn">🌽<span>Maïs</span></button>
-      <button class="tool" data-tool="carrot">🥕<span>Carotte</span></button>
-      <button class="tool" data-tool="build">🏗️<span>Bâtir</span></button>
-      <button id="ordersBtn" class="tool">🚁<span>Commandes</span></button>
-      <button id="factoryBtn" class="tool">🏭<span>Usines</span></button>
-      <button id="inventoryBtn" class="tool">📦<span>Stock</span></button>
+      <button class="tool active" data-tool="inspect">👆<span data-t>Action</span></button>
+      <button class="tool" data-tool="wheat">🌾<span data-t>Blé</span></button>
+      <button class="tool" data-tool="corn">🌽<span data-t>Maïs</span></button>
+      <button class="tool" data-tool="carrot">🥕<span data-t>Carotte</span></button>
+      <button class="tool" data-tool="build">🏗️<span data-t>Bâtir</span></button>
+      <button id="ordersBtn" class="tool">🚁<span data-t>Commandes</span></button>
+      <button id="factoryBtn" class="tool">🏭<span data-t>Usines</span></button>
+      <button id="inventoryBtn" class="tool">📦<span data-t>Stock</span></button>
     </nav>
 
     <section id="objective" class="glass">
-      <strong>Objectif</strong>
+      <strong data-t>Objectif</strong>
       <span id="questText">Plante 3 blés.</span>
-      <button id="claimQuest" disabled>Réclamer</button>
+      <button id="claimQuest" data-t disabled>Réclamer</button>
     </section>
 
     <div id="toast" role="status" aria-live="polite"></div>
@@ -64,8 +64,12 @@
       <div class="boot-card glass">
         <img src="assets/characters/francis_cover.png" alt="Francis" />
         <h1>Francis Farm</h1>
-        <p>Une ferme / ville façon mobile builder, repensée pour Telegram et pour Francis le Coq.</p>
-        <button id="startGame">Entrer dans le poulailler</button>
+        <p data-t>Plante, récolte, fabrique et livre : bâtis le plus beau poulailler avec Francis le Coq. 100 % gratuit.</p>
+        <button id="startGame" data-t>Entrer dans le poulailler</button>
+        <div class="flags">
+          <button id="flagFr" type="button" aria-label="Français"><svg viewBox="0 0 3 2"><rect width="1" height="2" fill="#0055A4"/><rect width="1" height="2" x="1" fill="#fff"/><rect width="1" height="2" x="2" fill="#EF4135"/></svg></button>
+          <button id="flagEn" type="button" aria-label="English"><svg viewBox="0 0 60 30"><clipPath id="s"><rect width="60" height="30"/></clipPath><g clip-path="url(#s)"><rect width="60" height="30" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" stroke="#C8102E" stroke-width="4"/><path d="M30,0 30,30M0,15 60,15" stroke="#fff" stroke-width="10"/><path d="M30,0 30,30M0,15 60,15" stroke="#C8102E" stroke-width="6"/></g></svg></button>
+        </div>
       </div>
     </section>
   </div>
